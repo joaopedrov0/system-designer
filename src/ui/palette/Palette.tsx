@@ -72,6 +72,11 @@ export default function Palette(props: { variant?: 'side' | 'sheet'; onAdded?: (
           </span>
         </PaletteButton>
       </ul>
+
+      {/* Aviso das métricas de visita: o index.html carrega o Cloudflare Web Analytics. */}
+      <p className="mt-auto px-4 pt-6 text-[11px] leading-snug text-slate-400">
+        Este site usa o Cloudflare Web Analytics para contar visitas, sem cookies nem rastreamento pessoal.
+      </p>
     </aside>
   )
 }
